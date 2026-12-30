@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kritikos.notas",
+      "sha256_cert_fingerprints": [
+        "80:EE:47:BF:01:76:9F:B2:CA:A6:2A:FF:DF:F5:6E:35:2F:34:89:63:C6:44:54:B8:9D:1F:C2:26:6D:85:72:2B",
+        "77:82:1D:A0:D3:F0:AF:E9:15:28:B3:2E:DB:3E:D4:2F:2B:48:86:5D:05:93:E0:C1:A4:DD:DE:6B:9A:98:F8:40",
+        "98:BE:1F:E9:C8:7C:B0:76:D9:8B:FF:BA:D6:E6:EF:37:D1:5E:9F:B6:71:8D:9E:BE:BE:B2:7C:E2:5A:3A:AC:19"
+      ]
+    }
+  }
+]

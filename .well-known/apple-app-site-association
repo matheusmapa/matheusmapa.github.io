@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["68RVD4WR86.app.kritikos.notas"],
+        "components": [{ "/": "/apps/kritikos/entrar*", "comment": "Convites de grupo do Kritikos" }]
+      }
+    ]
+  }
+}
